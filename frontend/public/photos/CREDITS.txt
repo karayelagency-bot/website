@@ -1,0 +1,4 @@
+All photos in this folder are from Pexels (pexels.com) and are free to use under the Pexels License:
+https://www.pexels.com/license/
+The original page of each photo is listed in backend/seed/photo-sizes.json.
+Replace them with photos of your own team, office and client work whenever you can.

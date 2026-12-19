@@ -1,0 +1,35 @@
+{
+  "name": "karayel-website-backend",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Karayel AI website: server, MongoDB, admin API and SEO (Express + Mongoose).",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.js && node scripts/seed.js",
+    "start": "node server.js",
+    "dev": "node server.js --dev",
+    "seed": "node scripts/seed.js",
+    "update": "node scripts/seed.js",
+    "seo:check": "node scripts/seo-check.js",
+    "password": "node scripts/password.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "sanitize-html": "^2.19.0",
+    "sharp": "^0.35.6",
+    "slugify": "^1.6.9"
+  }
+}
